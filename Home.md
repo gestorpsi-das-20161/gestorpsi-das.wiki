@@ -120,13 +120,13 @@
 * Method name have to start with lower case letter.
 
     ```Python
-    def confirmed(self):
+    def confirmed( self ):
     ```
 
 * If has more than one word, split them with an underline.
 
     ```Python
-    def not_confirmed(self):
+    def not_confirmed( self ):
     ```
 
 ## 4. Comments
