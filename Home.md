@@ -15,7 +15,9 @@
 
 [1. General](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#1-general)
   > [1.1. Spaces](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#11-spaces)
+
   > [1.2. Indent](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#12-indent)
+
   > [1.3. Copyright](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#13-copyright)
  
 [2. Class](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#2-class)
