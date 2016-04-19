@@ -22,6 +22,7 @@
  
 [2. Class](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#2-class)
   >[2.1. Class Name](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#21-class-name) 
+
   >[2.2. Class Struct](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#22-class-struct)
 
 [3. Method](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#3-method)
@@ -29,6 +30,7 @@
   
 [4. Comments](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#4-comments)
   >[4.1. One Line Comment](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#41-one-line-comment)
+
   >[4.2. Multi Line Comment](https://github.com/gestorpsi-das-20161/gestorpsi-das/wiki/#42-multi-line-comment) 
   
 ## 1. General
