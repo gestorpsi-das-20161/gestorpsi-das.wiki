@@ -6,7 +6,7 @@
 |------------------------|----------|
 |Ana Carolina Lopes da Silva|09/0078659|
 |Cristiano Costa de Sousa|10/44320|
-|Áulus Diniz||
+|Áulus Diniz|10/0007970|
 
 ***
 # **Style Sheet**
